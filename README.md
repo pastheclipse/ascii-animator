@@ -15,3 +15,18 @@ A Python script that turns static images into smooth, colorful animated ASCII vi
 git clone [https://github.com/pastheclipse/ascii-animator.git](https://github.com/pastheclipse/ascii-animator.git)
 cd ascii-animator
 pip install -r requirements.txt
+
+Local (CLI)
+python ascii_animator.py path/to/image.jpg -o result.mp4
+
+Optional arguments:
+
+-o, --output — output video filename (default: ascii_output.mp4)
+-w, --width — grid width in characters (default: 175)
+--font-size — font size in pixels (default: 10)
+--fps — frames per second (default: 60)
+-d, --duration — video duration in seconds (default: 12)
+
+Example with custom settings:
+
+python ascii_animator.py photo.jpg -o custom.mp4 -w 140 --fps 30 -d 8
