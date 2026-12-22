@@ -1,4 +1,5 @@
 # ASCII Animator
+Copyright (c) 2026 Hanami Studio
 
 A Python script that turns static images into smooth, colorful animated ASCII videos (`.mp4`) with procedural motion, bloom glow, diagonal light gleam, and floating particles. Works both locally via CLI and directly in Google Colab.
 
