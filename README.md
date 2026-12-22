@@ -13,9 +13,9 @@ A Python script that turns static images into smooth, colorful animated ASCII vi
 ## Installation
 
 ```bash
-git clone [https://github.com/pastheclipse/ascii-animator.git](https://github.com/pastheclipse/ascii-animator.git)
+git clone https://github.com/pastheclipse/ascii-animator.git
 cd ascii-animator
-pip install -r requirements.txt
+pip install -r requirements.txt```
 
 Local (CLI)
 python ascii_animator.py path/to/image.jpg -o result.mp4
